@@ -1,7 +1,15 @@
-# Titanic Survival Prediction
+# Iris Flower Classification
 
 ## Project Overview
-This project predicts whether a passenger survived the Titanic disaster using Machine Learning techniques.
+This project uses Machine Learning to classify Iris flowers into three species: Setosa, Versicolor, and Virginica.
+
+## Dataset
+The dataset contains:
+- Sepal Length
+- Sepal Width
+- Petal Length
+- Petal Width
+- Species
 
 ## Technologies Used
 - Python
@@ -11,23 +19,18 @@ This project predicts whether a passenger survived the Titanic disaster using Ma
 - Seaborn
 - Scikit-learn
 
-## Project Workflow
-1. Imported the required libraries.
-2. Loaded the Titanic dataset.
-3. Explored and analyzed the dataset.
-4. Visualized survival patterns.
-5. Handled missing values.
-6. Converted categorical data into numerical values.
-7. Split the dataset into training and testing sets.
-8. Trained a Random Forest Classifier.
-9. Predicted passenger survival.
-10. Evaluated model performance.
-
-## Model Used
+## Machine Learning Algorithm
 Random Forest Classifier
 
-## Model Accuracy
-62.57%
+## Project Workflow
+1. Importing Libraries
+2. Loading the Dataset
+3. Data Exploration
+4. Data Visualization
+5. Splitting the Dataset
+6. Model Training
+7. Prediction
+8. Model Evaluation
 
-## Conclusion
-The project demonstrates how machine learning can be used to analyze passenger information and predict survival outcomes.
+## Result
+The model predicts the species of Iris flowers based on their measurements. Model performance is evaluated using accuracy, classification report, and confusion matrix.
